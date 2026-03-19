@@ -1,0 +1,81 @@
+body{
+    height: 100%;
+    background: linear-gradient(45deg, rgba(224, 52, 36, 0.5),rgba(210, 101, 64, 0)), url(../images/seed.jpg) center center fixed;
+    background-size: cover;
+    font-size: 120%;
+}
+header{
+    background-color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 130%;
+}
+nav ul{
+   display: flex;
+   list-style: none;
+   justify-content: center; 
+   gap: 35px;
+   width: 80%;
+}
+nav{
+    width: 80%;
+    display: inline-block;
+    font-family: 'Times New Roman', Times, serif;
+}
+#navimg{
+    width: 15%;
+    position: relative;top: 20%;
+}
+.gallery{
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+   flex-wrap: wrap;
+}
+h1{
+    text-align: center;
+}
+nav a{
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+.current{
+    text-transform: uppercase;
+    background-color: rgb(218, 155, 155);
+}
+ 
+img:hover{
+    transform: scale(1.1);
+    transition: 0.3;
+}
+
+img:nth-child(odd){
+    border-color: blueviolet;
+    border-radius: 50px;
+}
+img:nth-child(even){
+    border-radius: 10px;
+}
+
+img{
+    border: solid;
+    margin: 5px;
+}
+
+main{
+    min-height: 100px;
+}
+
+p{
+    line-height: 20px;
+}
+
+.skip-link:focus{
+    position: static;
+    width: 5px;
+}
+.skip-link{
+    overflow: hidden;
+    position: absolute;
+    width: 1px;
+}
